@@ -1,0 +1,26 @@
+name: Hangeul Party verification
+on:
+  push:
+    branches: [main, "test/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --check questions.js && node --check engine.js && node --check game.js
+      - run: node --test tests/engine.test.cjs
+      - run: npm install --no-save --package-lock=false playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hangeulparty-responsive-screenshots
+          path: tests/screenshots
+          if-no-files-found: ignore

@@ -59,6 +59,7 @@ root.HangeulEngine=(function makeEngine(C){
   s.pending=null;s.phase="feedback";
  }
  function eligible(s){if(!s.pending||s.pending.revealed||s.pending.extra||!s.settings.steal)return [];return s.teams.map((_,i)=>i).filter(i=>i!==s.pending.team&&!s.pending.attempted.includes(i));}
+ function wheelFor(s){return s.settings.powers?WHEEL:WHEEL.map(w=>w.kind==='shield'?{...w,id:'safe',label:'그대로',kind:'mult',value:1}:w.kind==='extra'?{...w,id:'smallbonus',label:'+50점',kind:'add',value:50}:w);}
  function wheelGain(base,w){return w.kind==="mult"?Math.round(base*w.value):w.kind==="add"?base+w.value:base;}
  function reduce(state,action,rng=Math.random){
   const s=copy(state),a=action||{};
@@ -101,7 +102,7 @@ root.HangeulEngine=(function makeEngine(C){
     requirePhase(s,"reward");const p=pending(s),t=team(s,p.team);check(s.settings.roulette&&!p.extra&&t.spins>0,"룰렛 사용권이 없습니다.");t.spins--;p.wheel=clamp(Math.floor(rng()*WHEEL.length),0,WHEEL.length-1);s.phase="wheel";return s;
    }
    case "applyWheel":{
-    requirePhase(s,"wheel");const p=pending(s),t=team(s,p.team),w=WHEEL[p.wheel];check(!!w,"룰렛 결과가 없습니다.");let amount=wheelGain(p.base,w),reason="정답 · 룰렛 "+w.label;
+    requirePhase(s,"wheel");const p=pending(s),t=team(s,p.team),w=wheelFor(s)[p.wheel];check(!!w,"룰렛 결과가 없습니다.");let amount=wheelGain(p.base,w),reason="정답 · 룰렛 "+w.label;
     if(amount<p.base&&t.shield>0){t.shield--;amount=p.base;reason+=" · 방패 사용";}
     if(w.kind==="shield"){if(s.settings.powers){t.shield=1;}else reason+=" · 전략권 꺼짐";}
     if(w.kind==="extra"){if(s.settings.powers){t.extra=1;}else reason+=" · 전략권 꺼짐";}
@@ -156,6 +157,6 @@ root.HangeulEngine=(function makeEngine(C){
   return {state,history:ss.history.slice(0,-1)};
  }
  function ranking(s){const sorted=[...s.teams].sort((a,b)=>b.score-a.score);return sorted.map((t,i)=>({...t,rank:i===0?1:t.score===sorted[i-1].score?sorted.findIndex(x=>x.score===t.score)+1:i+1}));}
- return Object.freeze({TEAM_DEFS,WHEEL,DEFAULTS,settings,createGame,effective,reduce,eligible,wheelGain,session,execute,undo,ranking});
+ return Object.freeze({TEAM_DEFS,WHEEL,DEFAULTS,settings,createGame,effective,reduce,eligible,wheelFor,wheelGain,session,execute,undo,ranking});
 })(root.HangeulContent);
 })(globalThis);

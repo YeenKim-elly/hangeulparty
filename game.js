@@ -213,11 +213,11 @@
    row(button("판정 되돌리기",undo,"btn small subtle",!ss.history.length)),errBox("questionError"));
  }
  function svgEl(tag,attrs={},text){const el=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));if(text!==undefined)el.textContent=text;return el;}
- function buildWheel(){
+ function buildWheel(items){
   const w=svgEl("svg",{viewBox:"0 0 360 360",class:"wheel-svg",role:"img","aria-label":"보너스 룰렛"});
-  const R=169,c=180,n=E.WHEEL.length;
+  const R=169,c=180,n=items.length;
   const xy=(r,deg)=>[c+r*Math.cos(deg*Math.PI/180),c+r*Math.sin(deg*Math.PI/180)];
-  E.WHEEL.forEach((item,i)=>{
+  items.forEach((item,i)=>{
    const a=-90+i*360/n,b=a+360/n,m=(a+b)/2,[x1,y1]=xy(R,a),[x2,y2]=xy(R,b),[tx,ty]=xy(110,m);
    w.append(svgEl("path",{d:`M${c},${c} L${x1},${y1} A${R},${R} 0 0 1 ${x2},${y2} Z`,fill:item.color,stroke:"#152339","stroke-width":"3"}));
    const label=svgEl("text",{x:tx,y:ty+5,fill:"#fff","font-size":"16","font-weight":"750","text-anchor":"middle"},item.label);w.append(label);
@@ -226,7 +226,7 @@
   return w;
  }
  function renderWheel(root){
-  const s=state(),p=s.pending,t=s.teams[p.team],out=E.WHEEL[p.wheel],w=buildWheel();
+  const s=state(),p=s.pending,t=s.teams[p.team],out=E.wheelFor(s)[p.wheel],w=buildWheel(E.wheelFor(s));
   const result=node("div","wheel-outcome","돌아가는 중…"),info=node("p","wheel-desc","누적 점수에는 영향을 주지 않습니다. 이번 문제 점수만 변경됩니다.");
   const apply=button("결과 적용",()=>dispatch({type:"applyWheel"}),"btn success",true,"applyWheelBtn");
   const gen=++wheelGeneration;let finished=false;
