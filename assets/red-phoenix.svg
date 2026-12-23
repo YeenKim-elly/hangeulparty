@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title"><title id="title">주작</title><defs><radialGradient id="bg" cx="45%" cy="38%" r="70%"><stop stop-color="#ffad72" stop-opacity=".28"/><stop offset="1" stop-color="#492231"/></radialGradient><linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bd695c"/><stop offset=".45" stop-color="#ffad72"/><stop offset="1" stop-color="#bd695c"/></linearGradient><clipPath id="clip"><circle cx="120" cy="120" r="104"/></clipPath></defs><circle cx="120" cy="120" r="113" fill="#492231" stroke="#bd695c" stroke-width="2"/><circle cx="120" cy="120" r="105" fill="url(#bg)" stroke="url(#rim)" stroke-width="1.8"/><g fill="none" stroke="#bd695c" stroke-opacity=".28" stroke-width="1"><circle cx="120" cy="120" r="96" stroke-dasharray="2 6"/><path d="M120 17v14m0 178v14M17 120h14m178 0h14"/><path d="M47 47l10 10m126 126 10 10M193 47l-10 10M57 183l-10 10"/></g><g clip-path="url(#clip)">
+<defs><linearGradient id="feather" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#b93848"/><stop offset=".5" stop-color="#f2734d"/><stop offset="1" stop-color="#ffdc91"/></linearGradient></defs>
+<g fill="none" stroke="#f7bd77" stroke-width="1.5" opacity=".24"><circle cx="120" cy="100" r="67"/><circle cx="120" cy="100" r="77" stroke-dasharray="2 7"/></g>
+<g fill="url(#feather)" stroke="#5b2634" stroke-width="3.5" stroke-linejoin="round">
+<path d="M109 109Q77 38 29 47q18 24 26 40L22 70q13 28 48 46L33 104q19 30 61 38l22-15z"/>
+<path d="M131 109q34-71 81-62-18 24-26 40l33-17q-13 28-48 46l37-12q-19 30-61 38l-22-15z"/>
+<path d="M107 130q-28 24-44 66 35-14 52-47-5 45 5 64 10-19 5-64 17 33 52 47-16-42-44-66z"/>
+<path d="M109 130q-1 36-28 70 40-15 44-52 2 38 30 55-20-44-18-74z" opacity=".85"/>
+<path d="M114 74q-14-14-8-27 12 3 16 13 5-15 19-18l-4 17 19 3-15 8-2 16q-1 23 14 36-3 22-33 32-30-13-29-34 20-17 19-37z"/>
+<path d="M138 63l20 6-21 9" fill="#fbe1a0"/>
+</g>
+<path d="M110 94q-4 20-8 34l18 15 20-18q-13-18-13-37z" fill="#ffd48a" stroke="#743642" stroke-width="2.5"/>
+<g fill="none" stroke="#ffdb93" stroke-width="2.6" stroke-linecap="round"><path d="M103 119Q67 86 42 60M97 128Q62 111 42 91M137 119q36-33 61-59m-55 68q35-17 55-37M119 152l1 36M109 153q-11 22-25 34m47-34q11 22 25 34"/></g>
+<path d="M127 69l7-3 5 4-7 4z" fill="#4b2636"/><circle cx="135" cy="68" r="1.7" fill="#fff4d4"/>
+<g fill="#ffdc8a"><path d="M46 151l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M191 151l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/><circle cx="120" cy="31" r="4"/></g>
+</g><circle cx="120" cy="120" r="109" fill="none" stroke="#ffad72" stroke-opacity=".4" stroke-width="1"/></svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title"><title id="title">백호</title><defs><radialGradient id="bg" cx="45%" cy="38%" r="70%"><stop stop-color="#ffe9b3" stop-opacity=".28"/><stop offset="1" stop-color="#40384b"/></radialGradient><linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bca47a"/><stop offset=".45" stop-color="#ffe9b3"/><stop offset="1" stop-color="#bca47a"/></linearGradient><clipPath id="clip"><circle cx="120" cy="120" r="104"/></clipPath></defs><circle cx="120" cy="120" r="113" fill="#40384b" stroke="#bca47a" stroke-width="2"/><circle cx="120" cy="120" r="105" fill="url(#bg)" stroke="url(#rim)" stroke-width="1.8"/><g fill="none" stroke="#bca47a" stroke-opacity=".28" stroke-width="1"><circle cx="120" cy="120" r="96" stroke-dasharray="2 6"/><path d="M120 17v14m0 178v14M17 120h14m178 0h14"/><path d="M47 47l10 10m126 126 10 10M193 47l-10 10M57 183l-10 10"/></g><g clip-path="url(#clip)">
+<defs><linearGradient id="fur" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffbed"/><stop offset=".7" stop-color="#e2d7c3"/><stop offset="1" stop-color="#a6b8c4"/></linearGradient></defs>
+<g fill="none" stroke="#e8cb8e" opacity=".26" stroke-width="2"><path d="M18 177l32-25 27 18 36-33 27 27 24-20 55 30M27 190l40-24m112-5 34 27"/><circle cx="120" cy="112" r="76" stroke-dasharray="3 8"/></g>
+<g stroke="#303341" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M58 97q-32-17-24-43 7-25 39-12l17 20m92 35q32-17 24-43-7-25-39-12l-17 20" fill="url(#fur)"/>
+<path d="M45 63q9-16 26-3l6 10-20 16zM195 63q-9-16-26-3l-6 10 20 16z" fill="#c9a4a0"/>
+<path d="M61 76Q78 49 120 49t59 27l19 43-11 34-30 31-37 12-37-12-30-31-11-34z" fill="url(#fur)"/>
+<path d="M74 147q10-17 31-17l15 5 15-5q21 0 31 17-8 26-46 32-38-6-46-32z" fill="#faf5e6" stroke="#59616b" stroke-width="2.5"/>
+</g>
+<g fill="#353744"><path d="M118 51l-12 30 14-8 14 8-12-30zM90 56l4 23-25-12zM150 56l-4 23 25-12zM54 90l34 12-25 6zM186 90l-34 12 25 6zM44 122l38 6-20 12zM196 122l-38 6 20 12zM58 149l31 3-15 10zM182 149l-31 3 15 10zM93 86l27 9 27-9-10 18h-34z"/></g>
+<path d="M77 112q14-11 28 0m30 0q14-11 28 0" fill="none" stroke="#353744" stroke-width="4" stroke-linecap="round"/>
+<path d="M79 114l23 2-9 8-9-1zM161 114l-23 2 9 8 9-1z" fill="#d9a54b" stroke="#4b4050" stroke-width="2"/>
+<path d="M111 140q9-5 18 0l-9 10z" fill="#4c424b"/>
+<path d="M120 150v9m0 0q-8 8-17 2m17-2q8 8 17 2" stroke="#544753" stroke-width="2.7" stroke-linecap="round" fill="none"/>
+<g fill="#fff0bb"><path d="M34 101l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M205 101l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g>
+</g><circle cx="120" cy="120" r="109" fill="none" stroke="#ffe9b3" stroke-opacity=".4" stroke-width="1"/></svg>
