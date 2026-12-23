@@ -1,4 +1,4 @@
-/* Teacher-reviewed starter bank. Five classroom levels; two questions per category and point tier. */
+/* Draft classroom question bank; teacher review recommended. Five classroom levels; two questions per category and point tier. */
 (function(root){
 "use strict";
 const categories=[
@@ -45,10 +45,10 @@ const questions=[
     "category": "vocab",
     "level": 0,
     "points": 100,
-    "q": "선생님이 ‘가방’을 가리키며 말합니다. 어떤 물건인가요?",
+    "q": "선생님이 책을 넣는 물건을 가리켜 주세요. 이 물건의 이름은?",
     "answer": "가방",
     "explanation": "물건의 이름과 소리를 연결해요.",
-    "hint": "책을 넣어요",
+    "hint": "학교에 가져가요",
     "open": false
   },
   {
@@ -56,8 +56,8 @@ const questions=[
     "category": "vocab",
     "level": 0,
     "points": 100,
-    "q": "손으로 물을 마시는 시늉을 해 보세요. 무엇을 마실까요?",
-    "answer": "물",
+    "q": "선생님이 컵을 가리키며 읽어 주세요. 목이 마를 때 마시는 것은?",
+    "answer": "물 등",
     "explanation": "생활에서 쓰는 낱말을 배워요.",
     "hint": "목이 마를 때",
     "open": true
@@ -1102,8 +1102,8 @@ const questions=[
     "level": 4,
     "points": 400,
     "q": "‘모든 학생이 숙제를 안 했다.’의 모호함을 줄여 두 가지 문장으로 써 보세요.",
-    "answer": "아무 학생도 숙제를 하지 않았다 / 일부 학생은 숙제를 하지 않았다.",
-    "explanation": "부정의 범위가 달라질 수 있어요.",
+    "answer": "어느 학생도 숙제를 하지 않았다 / 모든 학생이 숙제를 한 것은 아니다.",
+    "explanation": "모두와 부정 표현의 범위를 구체적으로 밝혀요.",
     "hint": "모두와 일부",
     "open": true
   },
@@ -1717,10 +1717,10 @@ const questions=[
     "category": "culture",
     "level": 0,
     "points": 200,
-    "q": "명절에 어른께 인사하는 동작을 해 보세요.",
-    "answer": "절 또는 세배하는 모습",
+    "q": "설날에 어른께 새해 인사를 하는 동작을 해 보세요.",
+    "answer": "세배하는 모습",
     "explanation": "인사 예절을 배워요.",
-    "hint": "설날",
+    "hint": "두 손을 모아 인사",
     "open": true
   },
   {
@@ -1761,10 +1761,10 @@ const questions=[
     "category": "culture",
     "level": 0,
     "points": 400,
-    "q": "한글을 만든 왕의 이름을 들어 보았나요?",
+    "q": "한글을 만든 조선의 왕은 누구인가요?",
     "answer": "세종대왕",
     "explanation": "세종대왕은 훈민정음을 만들었어요.",
-    "hint": "세종",
+    "hint": "세종대왕을 떠올려 보세요.",
     "open": false
   },
   {
@@ -2058,9 +2058,9 @@ const questions=[
     "category": "culture",
     "level": 3,
     "points": 200,
-    "q": "명량해전 전의 12척 보고와 전투 당시 13척의 차이는?",
-    "answer": "수군 재건 당시 인계된 12척과 명량해전 당시 13척",
-    "explanation": "보고 시점과 전투 시점의 차이를 구분해요.",
+    "q": "명량해전의 12척과 13척을 설명할 때 무엇을 확인해야 하나요?",
+    "answer": "보고·인계 당시와 전투 당시의 시점, 전선 수의 기준을 확인한다.",
+    "explanation": "서로 다른 시점의 기록을 구분해요.",
     "hint": "시점",
     "open": true
   },
@@ -2499,10 +2499,10 @@ const questions=[
     "level": 2,
     "points": 200,
     "q": "‘손이 크다’의 관용적 뜻 한 가지는?",
-    "answer": "씀씀이가 크거나 음식을 많이 준비한다.",
+    "answer": "씀씀이가 후하거나 음식을 많이 마련한다는 뜻 등",
     "explanation": "문맥에 맞는 뜻을 찾을 수 있어요.",
     "hint": "많이 준비",
-    "open": false
+    "open": true
   },
   {
     "id": "expression-2-5",
@@ -2719,8 +2719,8 @@ const questions=[
     "level": 4,
     "points": 200,
     "q": "‘타산지석’의 뜻과 학습에서 활용하는 방법은?",
-    "answer": "다른 사람의 잘못이나 부족한 점도 자신의 수양에 도움이 됨 + 예",
-    "explanation": "다른 사례에서 배울 점을 찾아요.",
+    "answer": "다른 사람의 언행이나 사례를 자신의 수양과 학습에 참고함 + 예",
+    "explanation": "다른 사례의 좋은 점이나 부족한 점에서 배울 수 있어요.",
     "hint": "다른 돌",
     "open": true
   },
@@ -3147,7 +3147,7 @@ const questions=[
     "category": "thinking",
     "level": 3,
     "points": 200,
-    "q": "교사가 한 팀에 점수를 잘못 줬어요. 공정한 수정 절차를 제안하세요.",
+    "q": "팀 게임에서 점수 기록에 오류가 있어요. 공정한 수정 절차를 제안하세요.",
     "answer": "기록 확인, 잘못 준 팀에서 빼고 맞는 팀에 추가, 이유 공개",
     "explanation": "같은 기준과 투명한 기록을 유지해요.",
     "hint": "기록과 수정",
